@@ -1,0 +1,58 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #8E1919;
+    margin: 0;
+    padding: 0 16px;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+.title {
+    color: white;
+    margin-top: clamp(3rem, 15vh, 8rem);
+    text-align: center;
+}
+
+.title h1 {
+    font-size: clamp(4rem, 5vw, 2rem);
+}
+
+.start-button {
+    display: block;
+    margin: 2rem auto;
+
+    width: min(100%, 10rem);
+    min-height: 4rem;
+
+    border-radius: 40px;
+    font-size: clamp(1.2rem, 4vw, 1.8rem);
+    border: none;
+    font-family: "Vazirmatn", sans-serif;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.start-button:hover {
+    transform: scale(1.05);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .title {
+        margin-top: 5rem;
+    }
+
+    .start-button {
+        width: min(100%, 14rem);
+    }
+}
+
+
+/*/ ---- END OF INDEX STYLES --- /*/
+
+
+/*/ user select /*/
