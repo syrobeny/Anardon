@@ -1,38 +1,29 @@
 const message = document.querySelector("#message");
-const resultbutton = document.querySelector(".showresult1");
-const state = 0;
+const resultButton = document.querySelector(".showresult1");
 const timer = document.querySelector("#timer");
-const button = document.querySelector("#start");
-const img = document.querySelector("#img");
 
 let time = 30;
-let interval;
+let state = 0;
 
-document.addEventListener("DOMContentLoaded", function() {
-
-    const timer = document.querySelector("#timer");
-
-    const interval = setInterval(function() {
-
+if (timer) {
+    const interval = setInterval(function () {
         time--;
-        timer.textContent = time;
+        timer.textContent = Math.max(time, 0);
 
         if (time <= 0) {
             clearInterval(interval);
         }
-
     }, 1000);
+}
 
-});
-
-
-resultbutton.addEventListener("click", function() {
-    if (state === 0) {
-
-        message.style.display = "block";
-        resultbutton.textContent = "مرحله بعدی";
-        state = 1;
-    } else if (state === 1) {
-        window.location.href = "level2.html";
-    }
-});
+if (resultButton && message) {
+    resultButton.addEventListener("click", function () {
+        if (state === 0) {
+            message.style.display = "block";
+            resultButton.textContent = "مرحله بعدی";
+            state = 1;
+        } else {
+            window.location.href = "level2.html";
+        }
+    });
+}

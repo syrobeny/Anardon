@@ -17,7 +17,7 @@ body {
 }
 
 .title h1 {
-    font-size: clamp(4rem, 5vw, 2rem);
+    font-size: clamp(2rem, 8vw, 4rem);
 }
 
 .start-button {
@@ -58,7 +58,7 @@ body {
 /*/ user select /*/
 
 .anarimg{
-    width: clamp(24rem, 5vw, 2rem);
+    width: min(24rem, 80vw);
     display: block;
     margin-left: auto;
     margin-right: auto;
@@ -105,4 +105,31 @@ h3{
     color: white;
     font-size: 1rem;
     text-align: center;
+}
+
+/*/ END OF LEVEL 1 /*/
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.buttons button {
+    width: 10rem;
+    height: 5rem;
+
+    font-size: 1.5rem;
+    font-family: "Vazirmatn", sans-serif;
+
+    border-radius: 20px;
+    border: none;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.buttons button:hover {
+    transform: scale(1.05);
 }
