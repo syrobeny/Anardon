@@ -173,3 +173,47 @@ h3{
         width: min(100%, 14rem);
     }
 }
+
+
+.poem {
+    width: 80%;
+    color: white;
+    margin: 32px auto;
+    display: flex;
+    padding: 64px 0 32px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.poem p:nth-child(2n+1) {
+    text-align: left;
+    margin-left: 10%;
+}
+
+.poem p {
+    width: 45%;
+    font-family: "Vazirmatn", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 1.3em;
+    margin-bottom: 32px;
+}
+
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    direction: rtl;
+}

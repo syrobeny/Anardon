@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+  <script src="level1.js" defer></script>
+  <style>
+    .poem {
+      width: min(80%, 64rem);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(0.5rem, 2vw, 1.25rem) clamp(1rem, 4vw, 3rem);
+      padding: clamp(1.5rem, 6vw, 4rem) clamp(1rem, 4vw, 3rem);
+      overflow: visible;
+    }
+
+    .poem p {
+      width: auto;
+      min-width: 0;
+      margin: 0;
+      font-size: clamp(1rem, 2.2vw, 1.3rem);
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    .poem p:nth-child(2n+1) {
+      margin-left: 0;
+    }
+
+    @media (max-width: 600px) {
+      .poem {
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+        margin: 1rem auto;
+        padding: 1.25rem 1rem;
+      }
+
+      .poem p,
+      .poem p:nth-child(2n+1) {
+        text-align: right;
+      }
+    }
+  </style>
+  <title>Anardon</title>
+</head>
+<body>
+
+  <div class="poem">
+    <p>ای رخت چون خلد و لعلت سلسبیل</p>
+    <p>سلسبیلت کرده جان و دل سبیل</p>
+    <p>سبزپوشان خطت بر گرد لب</p>
+    <p>همچو مورانند گرد سلسبیل</p>
+    <p>ناوک چشم تو در هر گوشه‌ای</p>
+    <p>همچو من افتاده دارد صد قتیل</p>
+    <p>یا رب این آتش که در جان من است</p>
+    <p>سرد کن زان سان که کردی بر خلیل</p>
+    <p>من نمی‌یابم مجال ای دوستان</p>
+    <p>گر چه دارد او جمالی بس جمیل</p>
+    <p>پای ما لنگ است و منزل بس دراز</p>
+    <p>دست ما کوتاه و خرما بر نخیل</p>
+    <p>حافظ از سرپنجهٔ عشق نگار</p>
+    <p>همچو مور افتاده شد در پای پیل</p>
+    <p>شاه عالم را بقا و عز و ناز</p>
+    <p>باد و هر چیزی که باشد زین قبیل</p>
+  </div>
+
+</body>
+</html>

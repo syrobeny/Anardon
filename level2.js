@@ -40,6 +40,6 @@ answers.forEach(function (answer) {
 
 if (continueButton) {
     continueButton.addEventListener("click", function () {
-        window.location.href = "level4.html";
+        window.location.href = "level3.html";
     });
 }
