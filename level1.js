@@ -1,6 +1,7 @@
 const message = document.querySelector("#message");
 const resultButton = document.querySelector(".showresult1");
 const timer = document.querySelector("#timer");
+const image = document.querySelector("#img");
 
 let time = 30;
 let state = 0;
@@ -12,6 +13,9 @@ if (timer) {
 
         if (time <= 0) {
             clearInterval(interval);
+            if (image) {
+                image.style.display = "none";
+            }
         }
     }, 1000);
 }

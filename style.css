@@ -133,3 +133,43 @@ h3{
 .buttons button:hover {
     transform: scale(1.05);
 }
+
+.buttons button.correct-answer {
+    background-color: #27a844;
+    color: white;
+}
+
+.buttons button:disabled {
+    cursor: default;
+}
+
+.buttons button:disabled:hover {
+    transform: none;
+}
+
+.continue-button {
+    display: block;
+    margin: 2rem auto;
+    width: min(100%, 16rem);
+    min-height: 4rem;
+    border-radius: 40px;
+    border: none;
+    font-family: "Vazirmatn", sans-serif;
+    font-size: 1.25rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.continue-button:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .buttons {
+        flex-direction: column;
+    }
+
+    .buttons button {
+        width: min(100%, 14rem);
+    }
+}
